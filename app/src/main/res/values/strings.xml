@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">QuizAppV1</string>
+
+    <string name="question_text">¿The Sky is Blue?</string>
+
+    <string name="true_text">True</string>
+    <string name="false_text">False</string>
+
+    <string name="toast_true">¡True, it is blue! </string>
+    <string name="toast_false">It was true bro :( ❌</string>
+</resources>
